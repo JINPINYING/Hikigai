@@ -1,0 +1,12 @@
+﻿{
+  "keys": [
+    {
+      "kty": "RSA",
+      "kid": "cybermed-hikigai-2026-01",
+      "use": "sig",
+      "alg": "RS256",
+      "n": "x0mV-hgncVbUyqwLdMf9UM_-ao6q7TSTXIFx4DdHENqCGkQntsA6Utepkeu59A03nPAGclU2q2isIszR6eCwqU7fJ_0ddJTZeq-8eymsHLl0c17cVmuyuWovWFQtGNkKcfOtU9CP-cBddj7BOrwJebDkOVrMJ9voZrYaXUtHleX_Tv-7k-mOP2jOKYTWFgeotsXwmwbGAwQCDtLrJBDKfB-j4BTG5vFldSfg8LYeMkFUiLNhRGaDZWASbZ-SOi3m36eiBpg6tmFot5J1Ny54OmsuxMhxF45sXj9UKYlGaEmXW19htqYH13ZUTBH_npWrA5HmbhHiBWLzVCNf22qjTQ",
+      "e": "AQAB"
+    }
+  ]
+}
